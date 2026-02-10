@@ -18,20 +18,9 @@ This mini-project was built to:
 *   pass user input via arguments or environment variables,
 *   parse structured JSON responses,
 *   and think through how orchestration would work in a real tool.
+  
 
-.
-├── cmd/
-│   └── root.go  ## Entry point. Defines the CLI commands and flags.
-├── internal/
-│   ├── runner/
-│   │   └── python.go ##  Runs the Python script and handles I/O.
-│   └── model/
-│       └── result.go ## Defines the data structures for the JSON response.
-├── scripts/
-│   └── mock_service.py ##  The Python script that processes the query and returns JSON.
-├── go.mod
-├── README.md
-``` 
+
 
 ## 🚀 How to Run
 
